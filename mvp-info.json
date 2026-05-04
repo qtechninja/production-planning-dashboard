@@ -1,0 +1,19 @@
+{
+  "name": "Production Planning Dashboard",
+  "slug": "production-planning-dashboard",
+  "created_at": "2026-05-04T07:22:18.590Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://production-planning-dashboard-web.onrender.com",
+    "backend_prod": "https://production-planning-dashboard-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
